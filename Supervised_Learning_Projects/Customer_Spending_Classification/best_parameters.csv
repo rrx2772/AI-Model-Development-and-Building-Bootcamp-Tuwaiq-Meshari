@@ -1,0 +1,8 @@
+Model,Features,Best parameters
+Logistic Regression,9,{'C': 0.01}
+K-Nearest Neighbors,9,"{'n_neighbors': 15, 'weights': 'distance'}"
+Decision Tree,9,"{'max_depth': 3, 'min_samples_leaf': 20}"
+Random Forest,9,"{'max_depth': 8, 'min_samples_leaf': 5}"
+Gradient Boosting,9,"{'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 100}"
+Support Vector Classifier,9,"{'C': 1, 'kernel': 'rbf'}"
+Naive Bayes,20,{'var_smoothing': 0.1}

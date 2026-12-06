@@ -1,0 +1,7 @@
+Model,Features,Best parameters
+Linear Regression,9,{'fit_intercept': True}
+K-Nearest Neighbors,9,"{'n_neighbors': 25, 'weights': 'distance'}"
+Decision Tree,9,"{'max_depth': 2, 'min_samples_leaf': 5}"
+Random Forest,20,"{'max_depth': 4, 'min_samples_leaf': 5}"
+Gradient Boosting,20,"{'learning_rate': 0.03, 'max_depth': 1, 'n_estimators': 100}"
+Support Vector Regressor,20,"{'C': 10, 'epsilon': 100, 'kernel': 'linear'}"
